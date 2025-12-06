@@ -1,0 +1,25 @@
+{
+  "models": [
+    {
+      "title": "Ollama CodeLlama",
+      "model": "codellama:7b",
+      "contextLength": 4096,
+      "apiBase": "http://localhost:11434",
+      "provider": "ollama"
+    },
+    {
+      "title": "Ollama DeepSeek Coder",
+      "model": "deepseek-coder:latest",
+      "contextLength": 4096,
+      "apiBase": "http://localhost:11434",
+      "provider": "ollama"
+    }
+  ],
+  "tabAutocompleteModel": {
+    "title": "Ollama CodeLlama Tab",
+    "model": "codellama:7b",
+    "contextLength": 4096,
+    "apiBase": "http://localhost:11434",
+    "provider": "ollama"
+  }
+}

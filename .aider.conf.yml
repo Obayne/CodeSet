@@ -1,0 +1,3 @@
+model: ollama/codellama:7b
+edit-format: whole
+auto-commits: true
